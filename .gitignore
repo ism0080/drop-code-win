@@ -1,0 +1,9 @@
+.DS_Store
+# Native Windows build output
+out/
+
+# Logs
+*.log
+
+# Environment overrides
+.env
